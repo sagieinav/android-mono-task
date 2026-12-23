@@ -1,55 +1,50 @@
-# Gradle files
+# Gradle & Android build
 .gradle/
+.kotlin/
 build/
-
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
+**/build/
+!**/src/**/build/
 captures/
 .externalNativeBuild/
 .cxx/
 *.aab
 *.apk
+*.dm
+app-release.dm
 output-metadata.json
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+.gradletasknamecache
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
+# Local config & secrets
+local.properties
+google-services.json
 *.jks
 *.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
-
-# MacOS
-*.DS_Store
-
-# DB Seed
 serviceAccountKey.json
+
+# IDE & OS
+*.iml
+.idea/
+.project
+.classpath
+.DS_Store
+*.log
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# DB seed
 seed.js
 app/seed/
 
-# Android build artifacts
-*.dm
-app-release.dm
+# Local docs, media workspace & tools
+_vault
+.media/
+.archify/
+/.assets
 
-# Tests
+# Ignored test stubs
 **/designsystem/src/test/
 **/androidTest/
-
-# Documentation
-/.doc
-/.assets
-/screenshots-generator

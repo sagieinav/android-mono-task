@@ -1,9 +1,8 @@
-<h1 align="center">
-  <a href="https://github.com/sagieinav/android-mono-task"><img src="https://github.com/user-attachments/assets/1f8097ba-7108-4dbc-8c5c-4a6f92c4736e" alt="MonoTask Logo" width="200"></a>
-  <br>
-  MonoTask
-</h1>
-
+<p align="center">
+  <a href="https://github.com/sagieinav/android-mono-task">
+    <img alt="MonoTask — One task at a time" src="docs/media/cover.png" width="100%">
+  </a>
+</p>
 
 <p align="center">
   <b>A gamified task management app for Android that focuses on eliminating task paralysis and enhancing task completion.</b>
@@ -14,10 +13,8 @@
   •
   <a href="https://github.com/sagieinav/android-mono-task/issues">Request Feature</a>
   •
-  <a href="#4-demonstration">View Demo</a>
+  <a href="#5-demonstration">View Demo</a>
 </p>
-
-<h2></h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
@@ -27,31 +24,20 @@
   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License" />
 </p>
 
-
 <!-- Screenshots -->
-<img height="2917" alt="ss_batch1" src="https://github.com/user-attachments/assets/c8fa30fc-371c-48b1-93b4-0a9261094a2a" />
-<img height="2881" alt="ss_batch2" src="https://github.com/user-attachments/assets/01208d25-50e0-4b98-bf37-481e22128d05" />
-<img height="2895" alt="ss_batch3" src="https://github.com/user-attachments/assets/58058926-7e7f-4607-96a6-6ccf9f3ce099" />
-
-<!-- <p align="center">
-  <img src="https://github.com/user-attachments/assets/294e2731-869f-459a-9a62-13447138aba2" height="500"
-	  /><img src="https://github.com/user-attachments/assets/d891a239-640d-4c6b-9908-08a1a8acc51a" height="500"
-			/><img src="https://github.com/user-attachments/assets/981ca6ef-1a3c-478f-ab77-488ce260645b" height="500" />
+<p align="center">
+  <img alt="Focus Ace — One task at a time" src="docs/media/slide-01-focus.png" width="215" />
+  <img alt="Swipe to Act — Complete or snooze in one flick" src="docs/media/slide-02-swipe.png" width="215" />
+  <img alt="Kanban Flow — Sort and filter your way" src="docs/media/slide-03-kanban.png" width="215" />
+  <img alt="Statistics — Measure your momentum" src="docs/media/slide-04-stats.png" width="215" />
+  <img alt="Records &amp; Badges — Every milestone, rewarded" src="docs/media/slide-05-badges.png" width="215" />
+  <img alt="Friends — Stay accountable, together" src="docs/media/slide-06-friends.png" width="215" />
+  <img alt="Quick Capture — Capture tasks in seconds" src="docs/media/slide-07-quick-capture.png" width="215" />
+  <img alt="Customization — Tailored to how you work" src="docs/media/slide-08-customization.png" width="215" />
 </p>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/f3d855ec-478f-4b57-865a-edda39b3ceac" height="500"
-	  /><img src="https://github.com/user-attachments/assets/6b0050c6-c92c-462f-9262-74d8cd03b4ea" height="500"
-			/><img src="https://github.com/user-attachments/assets/87b1497d-2915-4193-9dc5-e92554dcae1f" height="500" />
-</p>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/193079e1-60dc-4732-bad5-da3fb11ea84a" height="500"
-	  /><img src="https://github.com/user-attachments/assets/b2a9a55a-afab-4f5c-9ee9-5e0b0f79b2a3" height="500"
-			/><img src="https://github.com/user-attachments/assets/d2d52e79-875d-4434-9c8a-dfd85d23d785" height="500" /> -->
-
-
-## 1 About The Project
+## About The Project
 
 Developed as a final project for the 'UI Development' course at Afeka College of Engineering, as part of my Computer Science BSc.
 
@@ -59,7 +45,7 @@ MonoTask rewards focus. The idea is simple: stop multitasking, lock in on one ta
 
 
 <!-- KEY FEATURES -->
-## 2 Key Features
+## Key Features
 
 - **Focus**: Work through tasks one at a time. Each completion awards XP based on task priority and snooze count.
 - **Kanban Board**: View and organize all tasks in an accessible kanban view, with sorting and archive support.
@@ -71,7 +57,7 @@ MonoTask rewards focus. The idea is simple: stop multitasking, lock in on one ta
 - **Custom Design System**: A dedicated `:designsystem` module with reusable Compose components, and a consistent visual language across all screens.
 
 <!-- TECH STACK -->
-## 3 Tech Stack
+## Tech Stack
 
 - **Language:** [Kotlin](https://kotlinlang.org/)
 - **UI Framework:** [Jetpack Compose](https://developer.android.com/jetpack/compose) with Material 3
@@ -83,7 +69,7 @@ MonoTask rewards focus. The idea is simple: stop multitasking, lock in on one ta
 - **Testing:** [JUnit 5](https://junit.org/junit5/), [Turbine](https://github.com/cashapp/turbine), [AssertK](https://github.com/willowtreeapps/assertk)
 
 <!-- ARCHITECTURE -->
-## 4 Architecture
+## Architecture
 
 The project follows Clean Architecture for the overall file structure of the project, and an optimized MVVM with Contract pattern as the app architecture.
 
@@ -123,22 +109,22 @@ android-mono-task/
 ```
 
 <!-- DEMONSTRATION -->
-## 5 Demonstration
+## Demonstration
 
 <!-- DEMO_VIDEO_URL -->
 
 > Demo video coming soon.
 
 <!-- GETTING STARTED -->
-## 6 Getting Started
+## Getting Started
 
-### 6.1 Install the App (Easy)
+### Install the App (Easy)
 
 Download the latest APK from the [Releases](https://github.com/sagieinav/android-mono-task/releases) page and install it on any Android device running API 26+.
 
 > **Note:** You may need to allow installation from unknown sources in your device settings.
 
-### 6.2 Build from Source
+### Build from Source
 
 For developers who want to import and run the project locally.
 
@@ -164,7 +150,7 @@ git clone https://github.com/sagieinav/android-mono-task.git
 4. Run on an emulator or physical device (API 26+)
 
 <!-- USAGE -->
-## 7 Usage
+## Usage
 
 **How to Use MonoTask:**
 
@@ -177,7 +163,7 @@ git clone https://github.com/sagieinav/android-mono-task.git
 
 
 <!-- ROADMAP -->
-## 8 Roadmap
+## Roadmap
 
 - [ ] Full onboarding flow for new users
 - [ ] Drag & Drop in the kanban screen
@@ -187,7 +173,7 @@ git clone https://github.com/sagieinav/android-mono-task.git
 
 
 <!-- LEARNING SOURCES -->
-## 9 Learning Sources
+## Learning Sources
 I've developed this app with Jetpack Compose, following all structural patterns that go with it.
 As this was the first time I was exposed to Compose, I had to learn its fundamentals by myself, as well as learning lots of things on-the-fly.
 
@@ -197,7 +183,7 @@ For enriching my knowledge further, I watched some YouTube videos of the excelle
 
 
 <!-- ASSETS AND CREDITS -->
-## 10 Assets and Credits
+## Assets and Credits
 
 - **[Haze](https://github.com/chrisbanes/haze)** by Chris Banes: blur and glassmorphism effects used in the UI
 - **[datetime-wheel-picker](https://github.com/darkokoa/datetime-wheel-picker)** by darkokoa: wheel-style date and time picker for task scheduling
@@ -207,7 +193,7 @@ For enriching my knowledge further, I watched some YouTube videos of the excelle
 
 
 <!-- CONTRIBUTORS -->
-## 11 Contributors
+## Contributors
 
 <div align="center">
   <a href="https://github.com/sagieinav/android-mono-task/graphs/contributors">
@@ -218,7 +204,6 @@ For enriching my knowledge further, I watched some YouTube videos of the excelle
 </div>
 
 
-## 12 License
+## License
 
 Distributed under the MIT License. See `LICENSE` for more information.
-
