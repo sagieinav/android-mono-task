@@ -35,12 +35,12 @@ MonoTask rewards focus. The idea is simple: stop multitasking, lock in on one ta
 
 <p align="center">
   <img alt="Focus Ace — One task at a time" src="docs/media/slide-01-focus.png" width="32%" />
-  <img alt="Swipe to Act — Complete or snooze in one flick" src="docs/media/slide-02-swipe.png" width="32%" />
-  <img alt="Kanban Flow — Sort and filter your way" src="docs/media/slide-03-kanban.png" width="32%" />
+  <img alt="Swipe to Act — Swipe to finish or snooze" src="docs/media/slide-02-swipe.png" width="32%" />
+  <img alt="Statistics — Measure your momentum" src="docs/media/slide-03-stats.png" width="32%" />
 </p>
 <p align="center">
-  <img alt="Statistics — Measure your momentum" src="docs/media/slide-04-stats.png" width="32%" />
-  <img alt="Records &amp; Badges — Every milestone, rewarded" src="docs/media/slide-05-badges.png" width="32%" />
+  <img alt="Records &amp; Badges — Every milestone, rewarded" src="docs/media/slide-04-badges.png" width="32%" />
+  <img alt="Kanban Flow — Zoom out when you want control" src="docs/media/slide-05-kanban.png" width="32%" />
   <img alt="Friends — Stay accountable, together" src="docs/media/slide-06-friends.png" width="32%" />
 </p>
 
