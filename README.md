@@ -13,7 +13,7 @@
   •
   <a href="https://github.com/sagieinav/android-mono-task/issues">Request Feature</a>
   •
-  <a href="#5-demonstration">View Demo</a>
+  <a href="#showcase">View Demo</a>
 </p>
 
 <p align="center">
@@ -24,25 +24,31 @@
   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License" />
 </p>
 
-<!-- Screenshots -->
-<p align="center">
-  <img alt="Focus Ace — One task at a time" src="docs/media/slide-01-focus.png" width="215" />
-  <img alt="Swipe to Act — Complete or snooze in one flick" src="docs/media/slide-02-swipe.png" width="215" />
-  <img alt="Kanban Flow — Sort and filter your way" src="docs/media/slide-03-kanban.png" width="215" />
-  <img alt="Statistics — Measure your momentum" src="docs/media/slide-04-stats.png" width="215" />
-  <img alt="Records &amp; Badges — Every milestone, rewarded" src="docs/media/slide-05-badges.png" width="215" />
-  <img alt="Friends — Stay accountable, together" src="docs/media/slide-06-friends.png" width="215" />
-  <img alt="Quick Capture — Capture tasks in seconds" src="docs/media/slide-07-quick-capture.png" width="215" />
-  <img alt="Customization — Tailored to how you work" src="docs/media/slide-08-customization.png" width="215" />
-</p>
-
-
 ## About The Project
 
 Developed as a final project for the 'UI Development' course at Afeka College of Engineering, as part of my Computer Science BSc.
 
-MonoTask rewards focus. The idea is simple: stop multitasking, lock in on one task, complete it, and earn XP. Users level up as they complete tasks, build streaks, and unlock achievements. 
+MonoTask rewards focus. The idea is simple: stop multitasking, lock in on one task, complete it, and earn XP. Users level up as they complete tasks, build streaks, and unlock achievements.
 
+<!-- SHOWCASE -->
+## Showcase
+
+<p align="center">
+  <img alt="Focus Ace — One task at a time" src="docs/media/slide-01-focus.png" width="32%" />
+  <img alt="Swipe to Act — Complete or snooze in one flick" src="docs/media/slide-02-swipe.png" width="32%" />
+  <img alt="Kanban Flow — Sort and filter your way" src="docs/media/slide-03-kanban.png" width="32%" />
+</p>
+<p align="center">
+  <img alt="Statistics — Measure your momentum" src="docs/media/slide-04-stats.png" width="32%" />
+  <img alt="Records &amp; Badges — Every milestone, rewarded" src="docs/media/slide-05-badges.png" width="32%" />
+  <img alt="Friends — Stay accountable, together" src="docs/media/slide-06-friends.png" width="32%" />
+</p>
+
+### Demo Video
+
+<!-- DEMO_VIDEO_URL -->
+
+> Demo video coming soon.
 
 <!-- KEY FEATURES -->
 ## Key Features
@@ -107,13 +113,6 @@ android-mono-task/
 	    ├── gesture/             # Swipe gestures
         └── theme/               # Color, typography, shape, custom tokens
 ```
-
-<!-- DEMONSTRATION -->
-## Demonstration
-
-<!-- DEMO_VIDEO_URL -->
-
-> Demo video coming soon.
 
 <!-- GETTING STARTED -->
 ## Getting Started
